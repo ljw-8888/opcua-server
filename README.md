@@ -32,7 +32,8 @@ hostname -I
 
 ## 다른 PC에서 접속
 
-클라이언트에 서버 IP와 포트를 입력한다.
+다른 PC에서 OPC UA 클라이언트를 실행한다. 직접 만든 OPC UA 수신 프로그램(receiver)을 사용해도 된다.
+클라이언트의 Endpoint URL(서버 주소)에 다음 주소를 입력한다.
 
 ```text
 opc.tcp://192.168.10.100:4840/hd/
@@ -48,6 +49,8 @@ opc.tcp://192.168.10.100:4840/hd/
 | Browse 경로 | `Objects → Telemetry` |
 | 온도 NodeId | `ns=2;s=Stream/1/Temperature` |
 | 하트비트 NodeId | `ns=2;s=System/Heartbeat` |
+
+연결 후 `Objects → Telemetry`에서 필요한 태그를 선택해 값을 읽거나 구독한다.
 
 인증과 암호화가 없는 내부망 테스트용 서버다.
 
