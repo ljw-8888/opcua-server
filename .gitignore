@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
